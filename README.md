@@ -1,5 +1,7 @@
 # Task app — algoriza-client-work
 
+Known earlier as **flutter_intership** (still the Android label) and **untitled** (still the package name).
+
 A Flutter to-do app built during work with **Algoriza**: tasks with a date timeline, favourites, notifications, and onboarding/auth screens.
 
 ## What it does
