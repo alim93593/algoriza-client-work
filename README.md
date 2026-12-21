@@ -1,16 +1,46 @@
-# flutter_intership
+# Task app — algoriza-client-work
 
-A new Flutter project.
+A Flutter to-do app built during work with **Algoriza**: tasks with a date timeline, favourites, notifications, and onboarding/auth screens.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+- **Tasks** (`home_page`, `task_tile`, `task_tile_done`, `task_tile_favorite`): the task list, with done and favourite states.
+- **Add task** (`add_task_bar`): the input bar for a new task.
+- **Date timeline**: `date_picker_timeline` across the top of the task list.
+- **Notifications** (`notification_page`, `services/notification_service`): local notifications scheduled with `flutter_local_notifications` and `flutter_native_timezone`.
+- **Onboarding and auth demos**: `on_boarding_screen`, `demo_login_screen`, `demo_register_screen`.
+- **Local cache**: `shared_preferences` through `CacheHelper` (theme choice is stored there).
+- **Theme**: light/dark switch kept in a Cubit (`app_main_cubit`).
 
-A few resources to get you started if this is your first Flutter project:
+## Stack
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+| Concern | Used |
+|---|---|
+| Framework | Flutter / Dart |
+| State | `bloc` / `flutter_bloc` + a Cubit |
+| Storage | `shared_preferences`, `sqflite` |
+| Notifications | `flutter_local_notifications`, `flutter_native_timezone`, `rxdart` |
+| UI | `date_picker_timeline`, `smooth_page_indicator`, `flutter_staggered_animations`, `font_awesome_flutter`, `country_code_picker` |
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Structure
+
+```
+lib/
+  componnents/   # form field, buttons, shared widgets, colors, theme
+  services/      # notification service
+  shared/        # cache helper
+  ui/            # cubit, screens, task widgets
+```
+
+## State
+
+- Last commit July 2022. Not maintained since.
+- No tests, not published.
+- The package name is still `untitled` and the login/register screens are demos; it was client work, kept here as a reference.
